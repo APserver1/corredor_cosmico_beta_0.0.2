@@ -1,0 +1,76 @@
+/* Reuse most classes from EditorNovelas.css, just add specific styles for CapEditor */
+
+.editor-novela-container.cap-editor-override {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  border: none !important;
+}
+
+.editor-novela-content.cap-editor-override {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.editor-split-layout.cap-editor-override {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  align-items: flex-start;
+}
+
+.editor-form-side.cap-editor-override {
+  flex: 1;
+  max-width: 50%;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.editor-preview-side.cap-editor-override {
+  flex: 1;
+  max-width: 50%;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  position: sticky;
+  top: 80px;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.editor-preview-side.cap-editor-override::-webkit-scrollbar {
+  width: 8px;
+}
+.editor-preview-side.cap-editor-override::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.square-upload {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 12px;
+}
+
+.square-upload .image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.loading-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: white;
+  font-size: 1.5rem;
+  background: rgba(0, 0, 0, 0.8);
+}
